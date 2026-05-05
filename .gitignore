@@ -1,0 +1,6 @@
+/target/
+/.built
+/.failed
+*.rs.bk
+.env
+.DS_Store
